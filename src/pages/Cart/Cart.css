@@ -1,0 +1,160 @@
+.cart{
+    margin-top:100px;
+
+}
+.cart-items-title{
+    display:grid;
+    grid-template-columns:  0.8fr 1.5fr 1fr 1fr 1fr 0.5fr;
+    align-items: center;
+    color: grey;
+    font-size: max(1vw 12px);
+
+}
+ .cart-items-item{
+    margin:10px 0px;
+     color:black;
+ }
+ .cart-items-item img{
+    width:50px;
+ }
+ .cart hr{
+    height:1px; 
+    background: #e2e2e2;
+     border: none;
+ }
+
+.cart-items-item .cross {
+  cursor: pointer;
+  
+}
+.cart-bottom{
+    margin-top: 80px;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+/* LEFT SIDE */
+
+.cart-total{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cart-total h2{
+    font-size: 24px;
+}
+
+.cart-total-details{
+    display: flex;
+    justify-content: space-between;
+    color: #555;
+}
+
+.cart-total hr{
+    margin: 10px 0;
+}
+
+.cart-total button{
+    border: none;
+    color: white;
+    background-color: #ff6347;
+    width: 260px;
+    padding: 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* RIGHT SIDE */
+
+.cart-promocode{
+    flex: 1;
+}
+
+.cart-promocode p{
+    color: #555;
+}
+
+.cart-promocode-input{
+    margin-top: 15px;
+    display: flex;
+    background: #eaeaea;
+    align-items: center;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.cart-promocode-input input{
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 14px 15px;
+    flex: 1;
+    font-size: 16px;
+}
+
+.cart-promocode-input button{
+    background: black;
+    color: white;
+    border: none;
+    padding: 14px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 140px;
+}
+
+/* Tablet */
+
+@media (max-width: 900px){
+    .cart-bottom{
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
+
+/* Mobile */
+
+@media (max-width: 750px){
+
+    .cart-total button{
+        width: 100%;
+    }
+
+    .cart-promocode-input{
+        flex-direction: column;
+        gap: 10px;
+        background: transparent;
+    }
+
+    .cart-promocode-input input{
+        width: 100%;
+        background: #eaeaea;
+        border-radius: 4px;
+        padding: 12px;
+    }
+
+    .cart-promocode-input button{
+        width: 100%;
+        padding: 12px;
+        border-radius: 4px;
+    }
+
+}
+
+
+/* Small Mobile */
+
+@media (max-width: 500px){
+
+    .cart-total h2{
+        font-size: 20px;
+    }
+
+    .cart-total-details{
+        font-size: 14px;
+    }
+
+}

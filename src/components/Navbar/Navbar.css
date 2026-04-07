@@ -1,0 +1,234 @@
+/* .navbar{
+    padding: 0px 0px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar .logo{
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+}
+ .navbar-menu{
+    display: flex;
+     list-style: none;
+     gap: 20px;
+      color:#49557e;
+      font-size: 18px;
+      
+}
+.navbar-right{
+    display:flex;
+     align-items: center;
+     gap:40px;
+}
+.navbar button{
+    background: transparent;
+    font-size: 16px;
+    color:#49557e;
+    border:1px solid tomato;
+    padding:10px 30px;
+    border-radius: 50px;
+     cursor: pointer;
+      transition: 0.3s;
+}
+.navbar button:hover{
+    background-color: #fff4f2;
+}
+
+.navbar .active{
+    padding-bottom: 2px;
+    border-bottom: 2px solid#49557e;
+}
+.navbar li{
+    cursor: pointer;
+}
+.navbar-search-icon{
+    position:relative;
+
+}
+.navbar-search-icon .dot{
+    position: absolute;
+    min-width: 10px;
+    min-height: 10px;
+    background-color: tomato;
+    border-radius:5px;
+    top:-8px;
+    right:-8px;
+}
+
+@media (max-width:1050px) {
+    .navbar .logo{
+        width:140px;
+
+    }
+    .navbar-menu{
+        gap: 20px;
+        font-size: 17px;
+    }
+    .navbar-right{
+        gap:30px;
+    }
+    .navbar-right img{
+width: 22px;
+    }
+    .navbar-right button{
+        padding :8px 25px;
+    }
+}
+
+@media (max-width:900px) {
+    .navbar .logo{
+        width:120px;
+
+    }
+    .navbar-menu{
+        gap: 15px;
+        font-size: 17px;
+    }
+    .navbar-right{
+        gap:20px;
+    }
+    .navbar-right img{
+width: 20px;
+    }
+    .navbar-right button{
+        padding :7px 20px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width:750px) {
+    
+    .navbar-menu{
+        display: none;
+    }
+    
+} 
+ */
+
+
+
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+/* Navbar */
+.navbar {
+  height: 80px;
+  background: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color:white;
+  padding: 1.rem 1.5rem;
+ position: fixed;
+  margin: 0 auto;
+  z-index: 1000;
+  /* box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); */
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+
+}
+
+
+.navbar img{
+  height: 80px;
+  width: auto;
+  object-fit: contain;
+  margin-right: 20px;
+  display: block;
+
+}
+
+
+.navbar-menu {
+  display: flex;
+  gap: 2.5rem;
+  list-style: none;
+}
+
+.navbar-menu a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  font-size: 1.3rem;
+  text-transform: capitalize;
+  transition: color 0.3s ease;
+}
+
+.navbar-menu a:hover,
+.navbar-menu .active {
+  color: #e53935;
+  border-bottom: 2px solid #e53935;
+  padding-bottom: 6px;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.navbar-right img {
+  height: 24px;
+  cursor: pointer;
+}
+
+.navbar-search-icon {
+  position: relative;
+}
+
+.navbar-search-icon .dot {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  height: 8px;
+  width: 8px;
+  background-color: #e53935;
+  border-radius: 50%;
+}
+
+.navbar-right button {
+  background-color: #e53935;
+  color: #fff;
+  border: none;
+  padding: 0.9rem 2rem;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: background-color 0.3s ease;
+}
+
+.navbar-right button:hover {
+  background-color: #c62828;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem 1.5rem;
+  }
+
+  .navbar-menu {
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+
+  .navbar-right {
+    margin-top: 1rem;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+}
